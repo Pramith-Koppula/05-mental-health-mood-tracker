@@ -1,0 +1,8 @@
+pandas
+numpy
+transformers
+scikit-learn
+pyecharts
+streamlit
+pytest
+nbformat
